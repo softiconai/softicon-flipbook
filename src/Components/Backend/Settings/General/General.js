@@ -206,7 +206,7 @@ const General = ({ attributes, setAttributes, onSelectPdf, onSelectPdfUrl, onSel
 					video={videos.leads} videoLabel={__('Watch lead capture in 45 seconds', 'softicon-flipbook')} />
 			</Panel>
 			<Panel id='shelf' title={__('Shelf', 'softicon-flipbook')} badge={__('Pro', 'softicon-flipbook')}>
-				<ProNotice href={editorInfo.pricing} text={__('Showing many books on one shelf, each opening in a popup, or every book of a category, is available in Pro.', 'softicon-flipbook')}
+				<ProNotice href={editorInfo.pricing} text={__('Showing many books on one shelf, each opening in a popup, or every book of a category, is available in Pro. The Room style puts the books in a lit bookcase: a click pulls a book out, turns it and opens it.', 'softicon-flipbook')}
 					video={videos.shelf} videoLabel={__('Watch the shelf in 45 seconds', 'softicon-flipbook')} />
 			</Panel>
 			<Panel id='protect' title={__('Protection', 'softicon-flipbook')} badge={__('Pro', 'softicon-flipbook')}>
