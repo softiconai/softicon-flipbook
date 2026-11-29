@@ -72,7 +72,7 @@ Video tutorials: [what's new in 30 seconds](https://www.youtube.com/watch?v=9o7e
 
 Everything above stays free, with no limits on books or pages. SoftIcon Flipbook Pro is a separate plugin for sites that want more from their books:
 
-* **Shelf of books** – show many books on a wooden shelf; a click on a cover opens that book in a popup. [Watch the shelf](https://www.youtube.com/watch?v=9UY2KNYzkGk&list=PLJEAefIarF4g).
+* **Shelf of books** – show many books on a wooden shelf; a click on a cover opens that book in a popup. The Room style puts them in a lit bookcase: a click pulls a book out, turns it and opens it. [Watch the shelf](https://www.youtube.com/watch?v=9UY2KNYzkGk&list=PLJEAefIarF4g) and [the Room style](https://www.youtube.com/watch?v=esGMJ8md4HA&list=PLJEAefIarF4g).
 * **Lead capture** – ask readers for their name and email after the pages you choose. Leads are saved on your site, with CSV download and an email for each new lead. [Watch lead capture](https://www.youtube.com/watch?v=GxbrW_pyAdA&list=PLJEAefIarF4g).
 * **Reading analytics** – opens and downloads per book, the most read pages and a daily chart, with a CSV export and no cookies. [Watch reading analytics](https://www.youtube.com/watch?v=ET4JXhOO-2s&list=PLJEAefIarF4g).
 * **PDF protection** – no download button, no right-click saving, and the PDF address kept out of the page.

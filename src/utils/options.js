@@ -33,6 +33,7 @@ export const videos = {
 	rtl: 'https://www.youtube.com/watch?v=MzZs4jJInFA' + LIST,
 	// Pro features
 	shelf: 'https://www.youtube.com/watch?v=9UY2KNYzkGk' + LIST,
+	room: 'https://www.youtube.com/watch?v=esGMJ8md4HA' + LIST,
 	buttons: 'https://www.youtube.com/watch?v=fS5RMGkPQXk' + LIST,
 	leads: 'https://www.youtube.com/watch?v=GxbrW_pyAdA' + LIST,
 	protect: 'https://www.youtube.com/watch?v=5UNgRO22s_Q' + LIST,
