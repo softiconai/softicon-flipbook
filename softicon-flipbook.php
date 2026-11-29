@@ -85,6 +85,10 @@ if ( function_exists( 'alfb_fs' ) ) {
             require_once ALFB_PLUGIN_PATH . 'includes/dashboard.php';
             require_once ALFB_PLUGIN_PATH . 'includes/black-friday.php';
 
+            // the translations kept in languages/; a WordPress.org language pack in wp-content/languages still comes first
+            add_action( 'init', function () {
+                load_plugin_textdomain( 'softicon-flipbook', false, dirname( plugin_basename( __FILE__ ) ) . '/languages' );
+            }, 0 );
             new ALFB_Flipbook\block();
             add_action( 'rest_api_init', array( 'ALFB_Flipbook\dashboard', 'routes' ) );
             if ( is_admin() ) {

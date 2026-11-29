@@ -9,7 +9,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-26T14:21:26+00:00\n"
+"POT-Creation-Date: 2026-11-29T14:28:14+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: softicon-flipbook\n"
@@ -42,7 +42,7 @@ msgid "Read the flipbook"
 msgstr ""
 
 #: build/render.php:70
-#: includes/dashboard.php:180
+#: includes/dashboard.php:181
 #: includes/shortcode.php:40
 #: build/dashboard.js:1
 #: build/dashboard.js:3
@@ -56,9 +56,9 @@ msgid "Open the PDF"
 msgstr ""
 
 #: includes/black-friday.php:35
-#: includes/dashboard.php:179
-#: includes/dashboard.php:188
-#: includes/dashboard.php:448
+#: includes/dashboard.php:180
+#: includes/dashboard.php:189
+#: includes/dashboard.php:449
 msgid "SoftIcon Flipbook"
 msgstr ""
 
@@ -168,53 +168,57 @@ msgstr ""
 msgid "Pro: every Pro feature in one minute"
 msgstr ""
 
-#: includes/dashboard.php:74
-msgid "Pro: a shelf of books"
+#: includes/dashboard.php:71
+msgid "Pro: the Room shelf"
 msgstr ""
 
 #: includes/dashboard.php:75
-msgid "Pro: page buttons"
+msgid "Pro: a shelf of books"
 msgstr ""
 
 #: includes/dashboard.php:76
-msgid "Pro: lead capture"
+msgid "Pro: page buttons"
 msgstr ""
 
 #: includes/dashboard.php:77
-msgid "Pro: protection and password"
+msgid "Pro: lead capture"
 msgstr ""
 
 #: includes/dashboard.php:78
-msgid "Pro: hotspots"
+msgid "Pro: protection and password"
 msgstr ""
 
 #: includes/dashboard.php:79
-msgid "Pro: branding"
+msgid "Pro: hotspots"
 msgstr ""
 
 #: includes/dashboard.php:80
-msgid "Pro: reading analytics"
+msgid "Pro: branding"
 msgstr ""
 
 #: includes/dashboard.php:81
-msgid "Pro: each post's own PDF (Meta Box, ACF)"
+msgid "Pro: reading analytics"
 msgstr ""
 
 #: includes/dashboard.php:82
+msgid "Pro: each post's own PDF (Meta Box, ACF)"
+msgstr ""
+
+#: includes/dashboard.php:83
 msgid "Pro: bookmarks and selectable text"
 msgstr ""
 
-#: includes/dashboard.php:188
-#: includes/dashboard.php:192
+#: includes/dashboard.php:189
+#: includes/dashboard.php:193
 msgid "Dashboard"
 msgstr ""
 
-#: includes/dashboard.php:194
-#: includes/dashboard.php:255
+#: includes/dashboard.php:195
+#: includes/dashboard.php:256
 msgid "Free vs Pro"
 msgstr ""
 
-#: includes/dashboard.php:201
+#: includes/dashboard.php:202
 #: build/dashboard.js:1
 #: build/dashboard.js:3
 #: build/dashboard.js:8
@@ -222,71 +226,71 @@ msgstr ""
 msgid "Video tutorials"
 msgstr ""
 
-#: includes/dashboard.php:233
+#: includes/dashboard.php:234
 msgid "Manage"
 msgstr ""
 
-#: includes/dashboard.php:234
+#: includes/dashboard.php:235
 msgid "Analytics"
 msgstr ""
 
-#: includes/dashboard.php:234
+#: includes/dashboard.php:235
 msgid "Opens and pages read"
 msgstr ""
 
-#: includes/dashboard.php:235
+#: includes/dashboard.php:236
 #: build/dashboard.js:9
 msgid "Leads"
 msgstr ""
 
-#: includes/dashboard.php:235
+#: includes/dashboard.php:236
 msgid "Emails from your readers"
 msgstr ""
 
-#: includes/dashboard.php:236
+#: includes/dashboard.php:237
 msgid "Defaults"
 msgstr ""
 
-#: includes/dashboard.php:236
+#: includes/dashboard.php:237
 msgid "One look for every book"
 msgstr ""
 
-#: includes/dashboard.php:237
+#: includes/dashboard.php:238
 #: build/dashboard.js:10
 msgid "Settings"
 msgstr ""
 
-#: includes/dashboard.php:237
+#: includes/dashboard.php:238
 msgid "Analytics and lead emails"
 msgstr ""
 
-#: includes/dashboard.php:244
+#: includes/dashboard.php:245
 msgid "Welcome"
 msgstr ""
 
-#: includes/dashboard.php:245
+#: includes/dashboard.php:246
 msgid "Demos"
 msgstr ""
 
-#: includes/dashboard.php:254
+#: includes/dashboard.php:255
 #: build/dashboard.js:8
 msgid "Pricing"
 msgstr ""
 
-#: includes/dashboard.php:257
+#: includes/dashboard.php:258
 #: build/index.js:6
 msgid "Help"
 msgstr ""
 
-#: includes/dashboard.php:343
+#: includes/dashboard.php:344
 msgid "(no title)"
 msgstr ""
 
-#: includes/dashboard.php:448
+#: includes/dashboard.php:449
 msgid "SoftIcon Flipbook Pro"
 msgstr ""
 
-#: includes/dashboard.php:452
+#: includes/dashboard.php:453
 msgid "The Flipbook dashboard needs JavaScript."
 msgstr ""
 
@@ -2370,11 +2374,15 @@ msgid "Shelf"
 msgstr ""
 
 #: build/index.js:6
-msgid "Showing many books on one shelf, each opening in a popup, or every book of a category, is available in Pro."
+msgid "Showing many books on one shelf, each opening in a popup, or every book of a category, is available in Pro. The Room style puts the books in a lit bookcase: a click pulls a book out, turns it and opens it."
 msgstr ""
 
 #: build/index.js:6
 msgid "Watch the shelf in 45 seconds"
+msgstr ""
+
+#: build/index.js:6
+msgid "Watch the Room style in 45 seconds"
 msgstr ""
 
 #: build/index.js:6
