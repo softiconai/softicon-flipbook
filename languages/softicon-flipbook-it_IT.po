@@ -40,7 +40,7 @@ msgid "Read the flipbook"
 msgstr "Leggi il flipbook"
 
 #: build/render.php:70
-#: includes/dashboard.php:181
+#: includes/dashboard.php:184
 #: includes/shortcode.php:40
 #: build/dashboard.js:1
 #: build/dashboard.js:3
@@ -54,9 +54,9 @@ msgid "Open the PDF"
 msgstr "Apri il PDF"
 
 #: includes/black-friday.php:35
-#: includes/dashboard.php:180
-#: includes/dashboard.php:189
-#: includes/dashboard.php:449
+#: includes/dashboard.php:183
+#: includes/dashboard.php:192
+#: includes/dashboard.php:452
 msgid "SoftIcon Flipbook"
 msgstr "SoftIcon Flipbook"
 
@@ -170,53 +170,65 @@ msgstr "Pro: tutte le funzionalità Pro in un minuto"
 msgid "Pro: the Room shelf"
 msgstr "Pro: lo scaffale Salotto"
 
-#: includes/dashboard.php:75
+#: includes/dashboard.php:72
+msgid "The plugin in 12 languages"
+msgstr "Il plugin in 12 lingue"
+
+#: includes/dashboard.php:73
+msgid "Pro: PDFs from Google Drive"
+msgstr "Pro: PDF da Google Drive"
+
+#: includes/dashboard.php:74
+msgid "Pro: the book in each reader's language"
+msgstr "Pro: il libro nella lingua di ogni lettore"
+
+#: includes/dashboard.php:78
 msgid "Pro: a shelf of books"
 msgstr "Pro: uno scaffale di libri"
 
-#: includes/dashboard.php:76
+#: includes/dashboard.php:79
 msgid "Pro: page buttons"
 msgstr "Pro: pulsanti di pagina"
 
-#: includes/dashboard.php:77
+#: includes/dashboard.php:80
 msgid "Pro: lead capture"
 msgstr "Pro: raccolta lead"
 
-#: includes/dashboard.php:78
+#: includes/dashboard.php:81
 msgid "Pro: protection and password"
 msgstr "Pro: protezione e password"
 
-#: includes/dashboard.php:79
+#: includes/dashboard.php:82
 msgid "Pro: hotspots"
 msgstr "Pro: hotspot"
 
-#: includes/dashboard.php:80
+#: includes/dashboard.php:83
 msgid "Pro: branding"
 msgstr "Pro: branding"
 
-#: includes/dashboard.php:81
+#: includes/dashboard.php:84
 msgid "Pro: reading analytics"
 msgstr "Pro: statistiche di lettura"
 
-#: includes/dashboard.php:82
+#: includes/dashboard.php:85
 msgid "Pro: each post's own PDF (Meta Box, ACF)"
 msgstr "Pro: il PDF di ogni articolo (Meta Box, ACF)"
 
-#: includes/dashboard.php:83
+#: includes/dashboard.php:86
 msgid "Pro: bookmarks and selectable text"
 msgstr "Pro: segnalibri e testo selezionabile"
 
-#: includes/dashboard.php:189
-#: includes/dashboard.php:193
+#: includes/dashboard.php:192
+#: includes/dashboard.php:196
 msgid "Dashboard"
 msgstr "Bacheca"
 
-#: includes/dashboard.php:195
-#: includes/dashboard.php:256
+#: includes/dashboard.php:198
+#: includes/dashboard.php:259
 msgid "Free vs Pro"
 msgstr "Free e Pro a confronto"
 
-#: includes/dashboard.php:202
+#: includes/dashboard.php:205
 #: build/dashboard.js:1
 #: build/dashboard.js:3
 #: build/dashboard.js:8
@@ -224,71 +236,71 @@ msgstr "Free e Pro a confronto"
 msgid "Video tutorials"
 msgstr "Video tutorial"
 
-#: includes/dashboard.php:234
+#: includes/dashboard.php:237
 msgid "Manage"
 msgstr "Gestisci"
 
-#: includes/dashboard.php:235
+#: includes/dashboard.php:238
 msgid "Analytics"
 msgstr "Statistiche"
 
-#: includes/dashboard.php:235
+#: includes/dashboard.php:238
 msgid "Opens and pages read"
 msgstr "Aperture e pagine lette"
 
-#: includes/dashboard.php:236
+#: includes/dashboard.php:239
 #: build/dashboard.js:9
 msgid "Leads"
 msgstr "Lead"
 
-#: includes/dashboard.php:236
+#: includes/dashboard.php:239
 msgid "Emails from your readers"
 msgstr "Le email dei tuoi lettori"
 
-#: includes/dashboard.php:237
+#: includes/dashboard.php:240
 msgid "Defaults"
 msgstr "Predefiniti"
 
-#: includes/dashboard.php:237
+#: includes/dashboard.php:240
 msgid "One look for every book"
 msgstr "Un unico stile per ogni libro"
 
-#: includes/dashboard.php:238
+#: includes/dashboard.php:241
 #: build/dashboard.js:10
 msgid "Settings"
 msgstr "Impostazioni"
 
-#: includes/dashboard.php:238
+#: includes/dashboard.php:241
 msgid "Analytics and lead emails"
 msgstr "Statistiche ed email dei lead"
 
-#: includes/dashboard.php:245
+#: includes/dashboard.php:248
 msgid "Welcome"
 msgstr "Benvenuto"
 
-#: includes/dashboard.php:246
+#: includes/dashboard.php:249
 msgid "Demos"
 msgstr "Demo"
 
-#: includes/dashboard.php:255
+#: includes/dashboard.php:258
 #: build/dashboard.js:8
 msgid "Pricing"
 msgstr "Prezzi"
 
-#: includes/dashboard.php:258
+#: includes/dashboard.php:261
 #: build/index.js:6
 msgid "Help"
 msgstr "Aiuto"
 
-#: includes/dashboard.php:344
+#: includes/dashboard.php:347
 msgid "(no title)"
 msgstr "(nessun titolo)"
 
-#: includes/dashboard.php:449
+#: includes/dashboard.php:452
 msgid "SoftIcon Flipbook Pro"
 msgstr "SoftIcon Flipbook Pro"
 
-#: includes/dashboard.php:453
+#: includes/dashboard.php:456
 msgid "The Flipbook dashboard needs JavaScript."
 msgstr "La bacheca di Flipbook richiede JavaScript."
 
@@ -1960,6 +1972,10 @@ msgstr "Mostrare un PDF da Google Drive, o da un sito che non lo consente, è di
 msgid "Insert from URL"
 msgstr "Inserisci da URL"
 
+#: build/index.js:3
+msgid "A PDF on Google Drive? Watch how, in a minute"
+msgstr "Un PDF su Google Drive? Guarda come, in un minuto"
+
 #. translators: %d: how many pages the book has
 #: build/index.js:4
 #, js-format
@@ -2046,6 +2062,10 @@ msgstr "Le impostazioni sì/no accettano yes, no, true, false, 1 o 0. Un nome o 
 #: build/index.js:6
 msgid "Every setting explained, in 2 minutes"
 msgstr "Ogni impostazione spiegata in 2 minuti"
+
+#: build/index.js:6
+msgid "The plugin in your language: 12 languages, in a minute"
+msgstr "Il plugin nella tua lingua: 12 lingue, in un minuto"
 
 #: build/index.js:6
 msgid "Email:"

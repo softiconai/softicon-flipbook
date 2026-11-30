@@ -40,7 +40,7 @@ msgid "Read the flipbook"
 msgstr "ফ্লিপবুকটি পড়ুন"
 
 #: build/render.php:70
-#: includes/dashboard.php:181
+#: includes/dashboard.php:184
 #: includes/shortcode.php:40
 #: build/dashboard.js:1
 #: build/dashboard.js:3
@@ -54,9 +54,9 @@ msgid "Open the PDF"
 msgstr "PDF খুলুন"
 
 #: includes/black-friday.php:35
-#: includes/dashboard.php:180
-#: includes/dashboard.php:189
-#: includes/dashboard.php:449
+#: includes/dashboard.php:183
+#: includes/dashboard.php:192
+#: includes/dashboard.php:452
 msgid "SoftIcon Flipbook"
 msgstr "SoftIcon Flipbook"
 
@@ -170,53 +170,65 @@ msgstr "Pro: এক মিনিটে সব Pro ফিচার"
 msgid "Pro: the Room shelf"
 msgstr "Pro: রুম তাক"
 
-#: includes/dashboard.php:75
+#: includes/dashboard.php:72
+msgid "The plugin in 12 languages"
+msgstr "১২টি ভাষায় প্লাগইন"
+
+#: includes/dashboard.php:73
+msgid "Pro: PDFs from Google Drive"
+msgstr "Pro: Google Drive থেকে PDF"
+
+#: includes/dashboard.php:74
+msgid "Pro: the book in each reader's language"
+msgstr "Pro: প্রত্যেক পাঠকের নিজের ভাষায় বই"
+
+#: includes/dashboard.php:78
 msgid "Pro: a shelf of books"
 msgstr "Pro: বইয়ের তাক"
 
-#: includes/dashboard.php:76
+#: includes/dashboard.php:79
 msgid "Pro: page buttons"
 msgstr "Pro: পাতার বাটন"
 
-#: includes/dashboard.php:77
+#: includes/dashboard.php:80
 msgid "Pro: lead capture"
 msgstr "Pro: লিড সংগ্রহ"
 
-#: includes/dashboard.php:78
+#: includes/dashboard.php:81
 msgid "Pro: protection and password"
 msgstr "Pro: সুরক্ষা ও পাসওয়ার্ড"
 
-#: includes/dashboard.php:79
+#: includes/dashboard.php:82
 msgid "Pro: hotspots"
 msgstr "Pro: হটস্পট"
 
-#: includes/dashboard.php:80
+#: includes/dashboard.php:83
 msgid "Pro: branding"
 msgstr "Pro: ব্র্যান্ডিং"
 
-#: includes/dashboard.php:81
+#: includes/dashboard.php:84
 msgid "Pro: reading analytics"
 msgstr "Pro: পড়ার অ্যানালিটিক্স"
 
-#: includes/dashboard.php:82
+#: includes/dashboard.php:85
 msgid "Pro: each post's own PDF (Meta Box, ACF)"
 msgstr "Pro: প্রতিটি পোস্টের নিজস্ব PDF (Meta Box, ACF)"
 
-#: includes/dashboard.php:83
+#: includes/dashboard.php:86
 msgid "Pro: bookmarks and selectable text"
 msgstr "Pro: বুকমার্ক ও নির্বাচনযোগ্য লেখা"
 
-#: includes/dashboard.php:189
-#: includes/dashboard.php:193
+#: includes/dashboard.php:192
+#: includes/dashboard.php:196
 msgid "Dashboard"
 msgstr "ড্যাশবোর্ড"
 
-#: includes/dashboard.php:195
-#: includes/dashboard.php:256
+#: includes/dashboard.php:198
+#: includes/dashboard.php:259
 msgid "Free vs Pro"
 msgstr "ফ্রি বনাম Pro"
 
-#: includes/dashboard.php:202
+#: includes/dashboard.php:205
 #: build/dashboard.js:1
 #: build/dashboard.js:3
 #: build/dashboard.js:8
@@ -224,71 +236,71 @@ msgstr "ফ্রি বনাম Pro"
 msgid "Video tutorials"
 msgstr "ভিডিও টিউটোরিয়াল"
 
-#: includes/dashboard.php:234
+#: includes/dashboard.php:237
 msgid "Manage"
 msgstr "ব্যবস্থাপনা"
 
-#: includes/dashboard.php:235
+#: includes/dashboard.php:238
 msgid "Analytics"
 msgstr "অ্যানালিটিক্স"
 
-#: includes/dashboard.php:235
+#: includes/dashboard.php:238
 msgid "Opens and pages read"
 msgstr "খোলা ও পড়া পাতার সংখ্যা"
 
-#: includes/dashboard.php:236
+#: includes/dashboard.php:239
 #: build/dashboard.js:9
 msgid "Leads"
 msgstr "লিড"
 
-#: includes/dashboard.php:236
+#: includes/dashboard.php:239
 msgid "Emails from your readers"
 msgstr "আপনার পাঠকদের ইমেইল"
 
-#: includes/dashboard.php:237
+#: includes/dashboard.php:240
 msgid "Defaults"
 msgstr "ডিফল্ট"
 
-#: includes/dashboard.php:237
+#: includes/dashboard.php:240
 msgid "One look for every book"
 msgstr "সব বইয়ের জন্য একই চেহারা"
 
-#: includes/dashboard.php:238
+#: includes/dashboard.php:241
 #: build/dashboard.js:10
 msgid "Settings"
 msgstr "সেটিংস"
 
-#: includes/dashboard.php:238
+#: includes/dashboard.php:241
 msgid "Analytics and lead emails"
 msgstr "অ্যানালিটিক্স ও লিড ইমেইল"
 
-#: includes/dashboard.php:245
+#: includes/dashboard.php:248
 msgid "Welcome"
 msgstr "স্বাগতম"
 
-#: includes/dashboard.php:246
+#: includes/dashboard.php:249
 msgid "Demos"
 msgstr "ডেমো"
 
-#: includes/dashboard.php:255
+#: includes/dashboard.php:258
 #: build/dashboard.js:8
 msgid "Pricing"
 msgstr "মূল্য"
 
-#: includes/dashboard.php:258
+#: includes/dashboard.php:261
 #: build/index.js:6
 msgid "Help"
 msgstr "সহায়তা"
 
-#: includes/dashboard.php:344
+#: includes/dashboard.php:347
 msgid "(no title)"
 msgstr "(শিরোনাম নেই)"
 
-#: includes/dashboard.php:449
+#: includes/dashboard.php:452
 msgid "SoftIcon Flipbook Pro"
 msgstr "SoftIcon Flipbook Pro"
 
-#: includes/dashboard.php:453
+#: includes/dashboard.php:456
 msgid "The Flipbook dashboard needs JavaScript."
 msgstr "Flipbook ড্যাশবোর্ডের জন্য JavaScript প্রয়োজন।"
 
@@ -1960,6 +1972,10 @@ msgstr "Google Drive থেকে, বা যে ওয়েবসাইট অ
 msgid "Insert from URL"
 msgstr "URL থেকে সন্নিবেশ করুন"
 
+#: build/index.js:3
+msgid "A PDF on Google Drive? Watch how, in a minute"
+msgstr "Google Drive-এ PDF? কীভাবে করবেন, এক মিনিটে দেখুন"
+
 #. translators: %d: how many pages the book has
 #: build/index.js:4
 #, js-format
@@ -2046,6 +2062,10 @@ msgstr "হ্যাঁ/না সেটিং yes, no, true, false, 1 বা 0 
 #: build/index.js:6
 msgid "Every setting explained, in 2 minutes"
 msgstr "প্রতিটি সেটিং-এর ব্যাখ্যা, 2 মিনিটে"
+
+#: build/index.js:6
+msgid "The plugin in your language: 12 languages, in a minute"
+msgstr "আপনার ভাষায় প্লাগইন: ১২টি ভাষা, এক মিনিটে"
 
 #: build/index.js:6
 msgid "Email:"

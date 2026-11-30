@@ -83,6 +83,7 @@ const General = ({ attributes, setAttributes, onSelectPdf, onSelectPdfUrl, onSel
 			<HelpCards cards={helpCards} />
 			<p className='alfbHelp'><ExternalLink href={videos.settings}>{__('Every setting explained, in 2 minutes', 'softicon-flipbook')}</ExternalLink></p>
 			<p className='alfbHelp'><ExternalLink href={videos.whatsnew}>{__('What\'s new: every new option, step by step', 'softicon-flipbook')}</ExternalLink></p>
+			<p className='alfbHelp'><ExternalLink href={videos.languages}>{__('The plugin in your language: 12 languages, in a minute', 'softicon-flipbook')}</ExternalLink></p>
 			<p className='alfbHelp'>{__('Email:', 'softicon-flipbook')} <a href='mailto:support@softiconai.com'>support@softiconai.com</a></p>
 			<Shortcode />
 		</Panel>

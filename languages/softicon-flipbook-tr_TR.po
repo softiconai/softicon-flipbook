@@ -40,7 +40,7 @@ msgid "Read the flipbook"
 msgstr "Flipbook'u oku"
 
 #: build/render.php:70
-#: includes/dashboard.php:181
+#: includes/dashboard.php:184
 #: includes/shortcode.php:40
 #: build/dashboard.js:1
 #: build/dashboard.js:3
@@ -54,9 +54,9 @@ msgid "Open the PDF"
 msgstr "PDF'i aç"
 
 #: includes/black-friday.php:35
-#: includes/dashboard.php:180
-#: includes/dashboard.php:189
-#: includes/dashboard.php:449
+#: includes/dashboard.php:183
+#: includes/dashboard.php:192
+#: includes/dashboard.php:452
 msgid "SoftIcon Flipbook"
 msgstr "SoftIcon Flipbook"
 
@@ -170,53 +170,65 @@ msgstr "Pro: bir dakikada tüm Pro özellikleri"
 msgid "Pro: the Room shelf"
 msgstr "Pro: Oda rafı"
 
-#: includes/dashboard.php:75
+#: includes/dashboard.php:72
+msgid "The plugin in 12 languages"
+msgstr "12 dilde eklenti"
+
+#: includes/dashboard.php:73
+msgid "Pro: PDFs from Google Drive"
+msgstr "Pro: Google Drive’dan PDF’ler"
+
+#: includes/dashboard.php:74
+msgid "Pro: the book in each reader's language"
+msgstr "Pro: kitap her okuyucunun kendi dilinde"
+
+#: includes/dashboard.php:78
 msgid "Pro: a shelf of books"
 msgstr "Pro: kitap rafı"
 
-#: includes/dashboard.php:76
+#: includes/dashboard.php:79
 msgid "Pro: page buttons"
 msgstr "Pro: sayfa düğmeleri"
 
-#: includes/dashboard.php:77
+#: includes/dashboard.php:80
 msgid "Pro: lead capture"
 msgstr "Pro: potansiyel müşteri toplama"
 
-#: includes/dashboard.php:78
+#: includes/dashboard.php:81
 msgid "Pro: protection and password"
 msgstr "Pro: koruma ve parola"
 
-#: includes/dashboard.php:79
+#: includes/dashboard.php:82
 msgid "Pro: hotspots"
 msgstr "Pro: etkin noktalar"
 
-#: includes/dashboard.php:80
+#: includes/dashboard.php:83
 msgid "Pro: branding"
 msgstr "Pro: markalama"
 
-#: includes/dashboard.php:81
+#: includes/dashboard.php:84
 msgid "Pro: reading analytics"
 msgstr "Pro: okuma analizleri"
 
-#: includes/dashboard.php:82
+#: includes/dashboard.php:85
 msgid "Pro: each post's own PDF (Meta Box, ACF)"
 msgstr "Pro: her yazının kendi PDF'i (Meta Box, ACF)"
 
-#: includes/dashboard.php:83
+#: includes/dashboard.php:86
 msgid "Pro: bookmarks and selectable text"
 msgstr "Pro: yer imleri ve seçilebilir metin"
 
-#: includes/dashboard.php:189
-#: includes/dashboard.php:193
+#: includes/dashboard.php:192
+#: includes/dashboard.php:196
 msgid "Dashboard"
 msgstr "Başlangıç"
 
-#: includes/dashboard.php:195
-#: includes/dashboard.php:256
+#: includes/dashboard.php:198
+#: includes/dashboard.php:259
 msgid "Free vs Pro"
 msgstr "Ücretsiz ve Pro karşılaştırması"
 
-#: includes/dashboard.php:202
+#: includes/dashboard.php:205
 #: build/dashboard.js:1
 #: build/dashboard.js:3
 #: build/dashboard.js:8
@@ -224,71 +236,71 @@ msgstr "Ücretsiz ve Pro karşılaştırması"
 msgid "Video tutorials"
 msgstr "Video eğitimleri"
 
-#: includes/dashboard.php:234
+#: includes/dashboard.php:237
 msgid "Manage"
 msgstr "Yönet"
 
-#: includes/dashboard.php:235
+#: includes/dashboard.php:238
 msgid "Analytics"
 msgstr "Analizler"
 
-#: includes/dashboard.php:235
+#: includes/dashboard.php:238
 msgid "Opens and pages read"
 msgstr "Açılmalar ve okunan sayfalar"
 
-#: includes/dashboard.php:236
+#: includes/dashboard.php:239
 #: build/dashboard.js:9
 msgid "Leads"
 msgstr "Potansiyel müşteriler"
 
-#: includes/dashboard.php:236
+#: includes/dashboard.php:239
 msgid "Emails from your readers"
 msgstr "Okuyucularınızdan gelen e-postalar"
 
-#: includes/dashboard.php:237
+#: includes/dashboard.php:240
 msgid "Defaults"
 msgstr "Varsayılanlar"
 
-#: includes/dashboard.php:237
+#: includes/dashboard.php:240
 msgid "One look for every book"
 msgstr "Tüm kitaplar için tek görünüm"
 
-#: includes/dashboard.php:238
+#: includes/dashboard.php:241
 #: build/dashboard.js:10
 msgid "Settings"
 msgstr "Ayarlar"
 
-#: includes/dashboard.php:238
+#: includes/dashboard.php:241
 msgid "Analytics and lead emails"
 msgstr "Analizler ve potansiyel müşteri e-postaları"
 
-#: includes/dashboard.php:245
+#: includes/dashboard.php:248
 msgid "Welcome"
 msgstr "Hoş geldiniz"
 
-#: includes/dashboard.php:246
+#: includes/dashboard.php:249
 msgid "Demos"
 msgstr "Demolar"
 
-#: includes/dashboard.php:255
+#: includes/dashboard.php:258
 #: build/dashboard.js:8
 msgid "Pricing"
 msgstr "Fiyatlandırma"
 
-#: includes/dashboard.php:258
+#: includes/dashboard.php:261
 #: build/index.js:6
 msgid "Help"
 msgstr "Yardım"
 
-#: includes/dashboard.php:344
+#: includes/dashboard.php:347
 msgid "(no title)"
 msgstr "(başlık yok)"
 
-#: includes/dashboard.php:449
+#: includes/dashboard.php:452
 msgid "SoftIcon Flipbook Pro"
 msgstr "SoftIcon Flipbook Pro"
 
-#: includes/dashboard.php:453
+#: includes/dashboard.php:456
 msgid "The Flipbook dashboard needs JavaScript."
 msgstr "Flipbook başlangıç ekranı JavaScript gerektirir."
 
@@ -1960,6 +1972,10 @@ msgstr "Google Drive'dan veya buna izin vermeyen bir web sitesinden PDF gösterm
 msgid "Insert from URL"
 msgstr "URL'den ekle"
 
+#: build/index.js:3
+msgid "A PDF on Google Drive? Watch how, in a minute"
+msgstr "Google Drive’da bir PDF mi? Nasıl yapıldığını bir dakikada izleyin"
+
 #. translators: %d: how many pages the book has
 #: build/index.js:4
 #, js-format
@@ -2046,6 +2062,10 @@ msgstr "Evet veya hayır ayarları yes, no, true, false, 1 veya 0 alır. Flipboo
 #: build/index.js:6
 msgid "Every setting explained, in 2 minutes"
 msgstr "2 dakikada tüm ayarların açıklaması"
+
+#: build/index.js:6
+msgid "The plugin in your language: 12 languages, in a minute"
+msgstr "Eklenti kendi dilinizde: 12 dil, bir dakikada"
 
 #: build/index.js:6
 msgid "Email:"
