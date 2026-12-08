@@ -4,7 +4,7 @@ Tags: flipbook, pdf flipbook, flip book, pdf viewer, pdf embed
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 7.1
-Stable tag: 1.11.0
+Stable tag: 1.12.0
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -18,7 +18,7 @@ Turn any PDF or set of images into a page-turning flipbook with a block editor b
 
 https://www.youtube.com/watch?v=5geq69DXoN8
 
-Video tutorials: [what's new in 30 seconds](https://www.youtube.com/watch?v=9o7efHaG-YM&list=PLJEAefIarF4g), [every new option, step by step](https://www.youtube.com/watch?v=A_lgGx9x3Ew&list=PLJEAefIarF4g), [the 30-second promo](https://www.youtube.com/watch?v=Oj9sHOZbb3A&list=PLJEAefIarF4g), [every setting explained](https://www.youtube.com/watch?v=H9IxgIocY68&list=PLJEAefIarF4g), [add a flipbook](https://www.youtube.com/watch?v=KGP_xpi8NGo&list=PLJEAefIarF4g), [the Hardcover design](https://www.youtube.com/watch?v=qqQeZQkX5ms&list=PLJEAefIarF4g) and [reading features](https://www.youtube.com/watch?v=1J7wCaUvugc&list=PLJEAefIarF4g) and [the lightbox](https://www.youtube.com/watch?v=XBJuUV9HpkA&list=PLJEAefIarF4g) and [the shortcode for the Classic Editor and Elementor](https://www.youtube.com/watch?v=slQlR4GTghg&list=PLJEAefIarF4g) and [autoplay](https://www.youtube.com/watch?v=bkuMUupI92Y&list=PLJEAefIarF4g) and [right to left and fullscreen on phones](https://www.youtube.com/watch?v=MzZs4jJInFA&list=PLJEAefIarF4g) and [the plugin in 12 languages](https://www.youtube.com/watch?v=GFwM7UV59NA&list=PLJEAefIarF4g), or watch the [whole playlist](https://www.youtube.com/playlist?list=PLJEAefIarF4g).
+Video tutorials: [what's new in 30 seconds](https://www.youtube.com/watch?v=9o7efHaG-YM&list=PLJEAefIarF4g), [search marks and PDFs that would not open](https://www.youtube.com/watch?v=9_WK41W2mr0&list=PLJEAefIarF4g), [every new option, step by step](https://www.youtube.com/watch?v=A_lgGx9x3Ew&list=PLJEAefIarF4g), [the 30-second promo](https://www.youtube.com/watch?v=Oj9sHOZbb3A&list=PLJEAefIarF4g), [every setting explained](https://www.youtube.com/watch?v=H9IxgIocY68&list=PLJEAefIarF4g), [add a flipbook](https://www.youtube.com/watch?v=KGP_xpi8NGo&list=PLJEAefIarF4g), [the Hardcover design](https://www.youtube.com/watch?v=qqQeZQkX5ms&list=PLJEAefIarF4g) and [reading features](https://www.youtube.com/watch?v=1J7wCaUvugc&list=PLJEAefIarF4g) and [the lightbox](https://www.youtube.com/watch?v=XBJuUV9HpkA&list=PLJEAefIarF4g) and [the shortcode for the Classic Editor and Elementor](https://www.youtube.com/watch?v=slQlR4GTghg&list=PLJEAefIarF4g) and [autoplay](https://www.youtube.com/watch?v=bkuMUupI92Y&list=PLJEAefIarF4g) and [right to left and fullscreen on phones](https://www.youtube.com/watch?v=MzZs4jJInFA&list=PLJEAefIarF4g) and [the plugin in 12 languages](https://www.youtube.com/watch?v=GFwM7UV59NA&list=PLJEAefIarF4g), or watch the [whole playlist](https://www.youtube.com/playlist?list=PLJEAefIarF4g).
 
 = Why choose SoftIcon Flipbook? =
 
@@ -48,7 +48,7 @@ Video tutorials: [what's new in 30 seconds](https://www.youtube.com/watch?v=9o7e
 * Thumbnails of all pages: a click opens that page
 * Links inside the PDF work: web and email links, and page links that turn the book
 * Table of contents from the PDF's bookmarks, or your own list of chapters, also for books made of images
-* Search: type a word, see the pages that have it with a short excerpt, and open one with a click
+* Search: type a word, see the pages that have it with a short excerpt, and open one with a click; the words are marked on the page
 * Share menu: Facebook, X, LinkedIn, Pinterest, email and Copy link for the page that is open; phones use their own share sheet (optional)
 * Print: readers print the whole book, one book page on each sheet of paper (optional)
 * Zoom with the toolbar buttons, a pinch on phones or Ctrl + scroll on computers; drag to move around a zoomed page
@@ -105,6 +105,7 @@ Everything above stays free, with no limits on books or pages. SoftIcon Flipbook
 * **PDF links as flipbooks** – one switch in Manage → Settings opens every link to a PDF on your site as a flipbook in a popup.
 * **Google Drive PDFs in your Media Library** – paste a Drive share link and the PDF is copied to your Media Library once, so the book loads from your own site.
 * **PDFs from Google Drive and other websites** – a Google Drive link, a Media Library kept on Google Drive by another plugin, or a PDF on a website that does not allow other sites to show it is read through your own site, which keeps a copy for a week. [Watch Google Drive PDFs](https://www.youtube.com/watch?v=VgHloxZaF0w&list=PLJEAefIarF4g).
+* **Share and embed** – one click makes the book's cover the post's featured image, so links shared on Facebook, WhatsApp, X and LinkedIn show the cover (with Yoast SEO, Rank Math, All in One SEO or no SEO plugin). Copy the cover with its link into an email or newsletter, and put the book on other websites with an embed code, only on the websites you list. [Watch share and embed](https://www.youtube.com/watch?v=9_WK41W2mr0&list=PLJEAefIarF4g).
 * **The book in each reader's language** – add a PDF for each language: readers get the one in their browser's language, a toolbar button switches, and their choice is kept for every book. No translated PDF? A Translate button shows the open pages' words in the reader's language beside the book (Chrome translates them on the reader's own device; other browsers get a Google Translate link). [Watch the book in each reader's language](https://www.youtube.com/watch?v=pznoAE3-JzQ&list=PLJEAefIarF4g).
 
 See [every Pro feature in one minute](https://www.youtube.com/watch?v=LtCj7-J2qXI&list=PLJEAefIarF4g).
@@ -112,6 +113,16 @@ See [every Pro feature in one minute](https://www.youtube.com/watch?v=LtCj7-J2qX
 Pro replaces the free plugin when you activate it, and every book you made keeps working. Prices and a full comparison are in Flipbook → Pricing in your dashboard.
 
 **Try Pro without risk:** start with a free trial from Flipbook → Pricing, no card needed, and every Pro plan comes with a 14-day money-back guarantee. Any problem or question, before or after you buy, email us at support@softiconai.com. We build SoftIcon Flipbook for the people who use it, and your satisfaction comes first.
+
+= Our favorite plugins =
+
+Five free plugins from the same team that work well with your flipbooks:
+
+* **[SoftIcon Poll](https://wordpress.org/plugins/softicon-poll/)** – ask your readers which catalog, product or topic they want next. Votes stay on your own site, with no account or outside service.
+* **[SoftIcon Document Viewer](https://wordpress.org/plugins/softicon-document-viewer/)** – for the Word, Excel, PowerPoint and CSV files a flipbook does not take: visitors read them right on your page, with no Google or Microsoft viewer.
+* **[SoftIcon Live Chat](https://wordpress.org/plugins/softicon-live-chat/)** – answer questions while customers read your catalog, and turn a reader into a buyer. Chats stay in your own database, with no monthly fee.
+* **[SoftIcon Related Posts](https://wordpress.org/plugins/softicon-related-posts/)** – show related posts under each article, so readers who finish a book or a post find the next one and stay on your site.
+* **[SoftIcon 3D Model Viewer](https://wordpress.org/plugins/softicon-model-viewer/)** – let shoppers turn your products around in 3D and place them in their own room with AR, next to the catalog that sells them.
 
 = Third-party libraries =
 
@@ -221,6 +232,12 @@ Earlier versions included the full Freemius SDK. Since we only need the opt-in, 
 
 If you opted in or skipped with an earlier version, your choice is kept and you are not asked again.
 
+= Where can I share ideas and meet other Flipbook users? =
+
+Join our **[SoftIcon community on Facebook](https://www.facebook.com/profile.php?id=61596264275302)**. You hear about new features first, see how others use their flipbooks, and get tips from our team and from other users. It is the friendliest place to say hello.
+
+Missing a feature? Ask for it on our **[roadmap and ideas board](https://softiconai.com/products/flipbook/roadmap-and-ideas/)**, or from the "Have an idea?" card on the Flipbook dashboard. Upvote the ideas you need: the most wanted ones are built first, and you can follow each one from review to release.
+
 = Which outside services does the plugin use? =
 
 * **Freemius** (wp.freemius.com, api.freemius.com) for the optional opt-in described above, only if you allow it. [Terms](https://freemius.com/terms/), [privacy policy](https://freemius.com/privacy/).
@@ -249,6 +266,12 @@ Ask in the [support forum](https://wordpress.org/support/plugin/softicon-flipboo
 9. The Flipbook dashboard with live demos, video tutorials and help.
 
 == Changelog ==
+
+= 1.12.0 =
+* New: a "Have an idea?" card on the Flipbook dashboard. Request a feature, or upvote the ideas of other Flipbook users on our roadmap.
+* New: Search marks the words on the page. After you open a result the words stay marked, until you close the search.
+* Fixed: a PDF that a server or cache sends wrong in parts ("Bad end offset") now opens: the book reads it once more as one file.
+* New: a Share and embed panel shows what Pro adds: the book's cover as the featured image and in link previews, the cover with its link for emails, and the book on other websites.
 
 = 1.11.0 =
 * New: the plugin in 12 languages: Spanish, German, French, Portuguese (Brazil), Italian, Japanese, Dutch, Russian, Turkish, Polish, Bengali and Arabic. The Flipbook dashboard, the block's settings and the reader's toolbar, menus and messages follow your site's language (Settings → General → Site Language). A WordPress.org language pack, when there is one, still comes first.
@@ -408,6 +431,9 @@ Ask in the [support forum](https://wordpress.org/support/plugin/softicon-flipboo
 * First release.
 
 == Upgrade Notice ==
+
+= 1.12.0 =
+The words you search for are marked on the page, and PDFs that a server sends wrong in parts now open.
 
 = 1.11.0 =
 SoftIcon Flipbook now speaks 12 languages and follows your site's language, plus short videos in the block. Your flipbooks don't change.
